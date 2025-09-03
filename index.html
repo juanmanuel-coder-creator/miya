@@ -1,0 +1,22 @@
+<!doctype html> 
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Merchant Support Gateway — Independent Partner</title>
+
+  <!-- Tailwind Play CDN (fast way to style without build) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* small custom styles */
+    .fade-in { animation: fadeIn .28s ease both; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+    .toast { position: fixed; right: 20px; bottom: 20px; z-index: 9999; }
+
+    /* Spinner (Shopify-style) */
+    .spinner { border: 3px solid #e5e7eb; border-top: 3px solid #10b981; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin: 0 auto; }
+    @keyframes spin { 0% { transform: rotate(0deg);} 100% { transform: rotate(360deg);} }
+  </style>
+
+  <!-- We'll set this href from CONFIG in JS so it'
